@@ -9,7 +9,7 @@ from django.core.paginator import Paginator
 # Create your views here.
 
 def test(request):   
-    return HttpResponse("Hello!!")
+    return HttpResponse("Avocado")
 
 def search_list(request):
     if 'cName' in request.GET:
