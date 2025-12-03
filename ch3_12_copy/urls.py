@@ -1,5 +1,5 @@
 """
-URL configuration for ch3_12 project.
+URL configuration for ch3_12_copy project.
 
 The `urlpatterns` list routes URLs to views. For more information please see:
     https://docs.djangoproject.com/en/5.2/topics/http/urls/
