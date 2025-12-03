@@ -3,7 +3,7 @@ import django
 import random
 
 # 設定 Django 環境
-os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'ch3_12_copy.settings')  # 改成你的 settings 模組路徑
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'ch3_12_copy_2.settings')  # 改成你的 settings 模組路徑
 django.setup()
 
 from myapp.models import Member, ProductType, Product, Price, Color, Size, ProductImage, ProductColorSize
